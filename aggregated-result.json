@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-01T10:52:59Z",
+  "timestamp": "2026-12-03T14:30:32Z",
   "summary": {
     "total": 666,
-    "passed": 121,
-    "failed": 447,
+    "passed": 124,
+    "failed": 444,
     "skipped": 98,
     "duration_seconds": 4
   },
@@ -754,8 +754,8 @@
     },
     {
       "name": "fldterm",
-      "status": "FAIL",
-      "error": "Output differs from fldterm.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "fmtspcl-mpfr",
@@ -1514,8 +1514,8 @@
     },
     {
       "name": "leaddig",
-      "status": "FAIL",
-      "error": "Output differs from leaddig.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "leadnl",
@@ -2864,8 +2864,8 @@
     },
     {
       "name": "sortglos",
-      "status": "FAIL",
-      "error": "Output differs from sortglos.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "sortu",
