@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-03T18:46:16Z",
+  "timestamp": "2026-12-04T20:58:14Z",
   "summary": {
     "total": 666,
-    "passed": 124,
-    "failed": 444,
+    "passed": 126,
+    "failed": 442,
     "skipped": 98,
     "duration_seconds": 4
   },
@@ -2599,8 +2599,8 @@
     },
     {
       "name": "regexpbrack",
-      "status": "FAIL",
-      "error": "Output differs from regexpbrack.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "regexpbrack2",
@@ -3244,8 +3244,8 @@
     },
     {
       "name": "unicode1",
-      "status": "FAIL",
-      "error": "Output differs from unicode1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "uninit2",
