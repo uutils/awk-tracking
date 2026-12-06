@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-05T10:26:42Z",
+  "timestamp": "2026-12-06T02:50:26Z",
   "summary": {
     "total": 666,
     "passed": 126,
     "failed": 442,
     "skipped": 98,
-    "duration_seconds": 3
+    "duration_seconds": 4
   },
   "environment": {
     "rust_awk_version": "0.1.0",
