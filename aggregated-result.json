@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-15T17:48:41Z",
+  "timestamp": "2026-12-16T20:42:52Z",
   "summary": {
     "total": 666,
-    "passed": 126,
-    "failed": 442,
+    "passed": 132,
+    "failed": 436,
     "skipped": 98,
     "duration_seconds": 4
   },
@@ -344,8 +344,8 @@
     },
     {
       "name": "binmode1",
-      "status": "FAIL",
-      "error": "Output differs from binmode1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "callparam",
@@ -2039,23 +2039,23 @@
     },
     {
       "name": "nsawk1b",
-      "status": "FAIL",
-      "error": "Output differs from nsawk1b.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nsawk1c",
-      "status": "FAIL",
-      "error": "Output differs from nsawk1c.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nsawk2a",
-      "status": "FAIL",
-      "error": "Output differs from nsawk2a.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nsawk2b",
-      "status": "FAIL",
-      "error": "Output differs from nsawk2b.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nsbad",
@@ -2524,8 +2524,8 @@
     },
     {
       "name": "range1",
-      "status": "FAIL",
-      "error": "Output differs from range1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "range2",
