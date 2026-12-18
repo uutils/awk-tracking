@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-17T08:52:33Z",
+  "timestamp": "2026-12-18T09:25:55Z",
   "summary": {
     "total": 666,
-    "passed": 132,
-    "failed": 436,
+    "passed": 139,
+    "failed": 429,
     "skipped": 98,
-    "duration_seconds": 3
+    "duration_seconds": 4
   },
   "environment": {
     "rust_awk_version": "0.1.0",
@@ -24,8 +24,8 @@
     },
     {
       "name": "aarray1",
-      "status": "FAIL",
-      "error": "Output differs from aarray1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "aasort",
@@ -239,8 +239,8 @@
     },
     {
       "name": "aryunasgn",
-      "status": "FAIL",
-      "error": "Output differs from aryunasgn.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "asgext",
@@ -829,8 +829,8 @@
     },
     {
       "name": "fordel",
-      "status": "FAIL",
-      "error": "Output differs from fordel.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "fork",
@@ -844,8 +844,8 @@
     },
     {
       "name": "forref",
-      "status": "FAIL",
-      "error": "Output differs from forref.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "forsimp",
@@ -1954,8 +1954,8 @@
     },
     {
       "name": "nlstrina",
-      "status": "FAIL",
-      "error": "Output differs from nlstrina.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nlstringtest",
@@ -2079,8 +2079,8 @@
     },
     {
       "name": "nsforloop",
-      "status": "FAIL",
-      "error": "Output differs from nsforloop.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nsfuncrecurse",
@@ -2969,8 +2969,8 @@
     },
     {
       "name": "strsubscript",
-      "status": "FAIL",
-      "error": "Output differs from strsubscript.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "strtod",
