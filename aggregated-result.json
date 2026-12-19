@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T09:25:55Z",
+  "timestamp": "2026-12-19T09:53:39Z",
   "summary": {
     "total": 666,
     "passed": 139,
@@ -2079,8 +2079,8 @@
     },
     {
       "name": "nsforloop",
-      "status": "PASS",
-      "error": ""
+      "status": "FAIL",
+      "error": "Output differs from nsforloop.ok"
     },
     {
       "name": "nsfuncrecurse",
@@ -3189,8 +3189,8 @@
     },
     {
       "name": "typedregex5",
-      "status": "FAIL",
-      "error": "Output differs from typedregex5.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "typedregex6",
