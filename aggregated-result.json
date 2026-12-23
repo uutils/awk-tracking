@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-22T20:43:25Z",
+  "timestamp": "2026-12-23T19:05:58Z",
   "summary": {
     "total": 666,
-    "passed": 139,
-    "failed": 429,
+    "passed": 140,
+    "failed": 428,
     "skipped": 98,
     "duration_seconds": 3
   },
@@ -844,8 +844,8 @@
     },
     {
       "name": "forref",
-      "status": "FAIL",
-      "error": "Output differs from forref.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "forsimp",
