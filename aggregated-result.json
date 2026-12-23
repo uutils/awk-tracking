@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-19T09:53:39Z",
+  "timestamp": "2026-12-22T20:43:25Z",
   "summary": {
     "total": 666,
     "passed": 139,
     "failed": 429,
     "skipped": 98,
-    "duration_seconds": 4
+    "duration_seconds": 3
   },
   "environment": {
     "rust_awk_version": "0.1.0",
@@ -844,8 +844,8 @@
     },
     {
       "name": "forref",
-      "status": "PASS",
-      "error": ""
+      "status": "FAIL",
+      "error": "Output differs from forref.ok"
     },
     {
       "name": "forsimp",
@@ -2079,8 +2079,8 @@
     },
     {
       "name": "nsforloop",
-      "status": "FAIL",
-      "error": "Output differs from nsforloop.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nsfuncrecurse",
