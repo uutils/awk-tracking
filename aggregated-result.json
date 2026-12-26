@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-23T19:05:58Z",
+  "timestamp": "2026-12-25T23:29:29Z",
   "summary": {
     "total": 666,
-    "passed": 140,
-    "failed": 428,
+    "passed": 166,
+    "failed": 402,
     "skipped": 98,
     "duration_seconds": 3
   },
@@ -154,8 +154,8 @@
     },
     {
       "name": "arrymem1",
-      "status": "FAIL",
-      "error": "Output differs from arrymem1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "arryref2",
@@ -179,8 +179,8 @@
     },
     {
       "name": "arynasty",
-      "status": "FAIL",
-      "error": "Output differs from arynasty.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "arynocls",
@@ -634,13 +634,13 @@
     },
     {
       "name": "double1",
-      "status": "FAIL",
-      "error": "Output differs from double1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "double2",
-      "status": "FAIL",
-      "error": "Output differs from double2.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "dumpvars",
@@ -649,8 +649,8 @@
     },
     {
       "name": "dynlj",
-      "status": "FAIL",
-      "error": "Output differs from dynlj.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "elemnew1",
@@ -999,8 +999,8 @@
     },
     {
       "name": "fwtest3",
-      "status": "FAIL",
-      "error": "Output differs from fwtest3.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "fwtest4",
@@ -1484,8 +1484,8 @@
     },
     {
       "name": "intprec",
-      "status": "FAIL",
-      "error": "Output differs from intprec.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "iobug1",
@@ -1634,8 +1634,8 @@
     },
     {
       "name": "math",
-      "status": "FAIL",
-      "error": "Output differs from math.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "mbfw1",
@@ -2079,13 +2079,13 @@
     },
     {
       "name": "nsforloop",
-      "status": "PASS",
-      "error": ""
+      "status": "FAIL",
+      "error": "Output differs from nsforloop.ok"
     },
     {
       "name": "nsfuncrecurse",
-      "status": "FAIL",
-      "error": "Output differs from nsfuncrecurse.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nsidentifier",
@@ -2289,8 +2289,8 @@
     },
     {
       "name": "pcntplus",
-      "status": "FAIL",
-      "error": "Output differs from pcntplus.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "pid",
@@ -2339,8 +2339,8 @@
     },
     {
       "name": "printf-corners",
-      "status": "FAIL",
-      "error": "Output differs from printf-corners.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "printf-corners-mpfr",
@@ -2354,8 +2354,8 @@
     },
     {
       "name": "printf1",
-      "status": "FAIL",
-      "error": "Output differs from printf1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "printfbad1",
@@ -2369,8 +2369,8 @@
     },
     {
       "name": "printfbad3",
-      "status": "FAIL",
-      "error": "Output differs from printfbad3.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "printfbad4",
@@ -2379,8 +2379,8 @@
     },
     {
       "name": "printfchar",
-      "status": "FAIL",
-      "error": "Output differs from printfchar.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "printhuge",
@@ -2619,8 +2619,8 @@
     },
     {
       "name": "reginttrad",
-      "status": "FAIL",
-      "error": "Output differs from reginttrad.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "regnul1",
@@ -2719,8 +2719,8 @@
     },
     {
       "name": "rsnullre",
-      "status": "FAIL",
-      "error": "Output differs from rsnullre.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "rsnulw",
@@ -2774,18 +2774,18 @@
     },
     {
       "name": "rswhite",
-      "status": "FAIL",
-      "error": "Output differs from rswhite.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "rtlen",
-      "status": "FAIL",
-      "error": "Output differs from rtlen.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "rtlen01",
-      "status": "FAIL",
-      "error": "Output differs from rtlen01.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "rtlenmb",
@@ -2959,8 +2959,8 @@
     },
     {
       "name": "strnum1",
-      "status": "FAIL",
-      "error": "Output differs from strnum1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "strnum2",
@@ -3034,13 +3034,13 @@
     },
     {
       "name": "subslash",
-      "status": "FAIL",
-      "error": "Output differs from subslash.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "substr",
-      "status": "FAIL",
-      "error": "Output differs from substr.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "swaplns",
@@ -3194,8 +3194,8 @@
     },
     {
       "name": "typedregex6",
-      "status": "FAIL",
-      "error": "Output differs from typedregex6.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "typeof1",
@@ -3214,8 +3214,8 @@
     },
     {
       "name": "typeof4",
-      "status": "FAIL",
-      "error": "Output differs from typeof4.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "typeof5",
@@ -3279,8 +3279,8 @@
     },
     {
       "name": "uparrfs",
-      "status": "FAIL",
-      "error": "Output differs from uparrfs.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "uplus",
@@ -3329,8 +3329,8 @@
     },
     {
       "name": "zero2",
-      "status": "FAIL",
-      "error": "Output differs from zero2.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "zeroe0",
@@ -3339,8 +3339,8 @@
     },
     {
       "name": "zeroflag",
-      "status": "FAIL",
-      "error": "Output differs from zeroflag.ok"
+      "status": "PASS",
+      "error": ""
     }
   ]
 }
