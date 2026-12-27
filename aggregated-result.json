@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-25T23:29:29Z",
+  "timestamp": "2026-12-26T21:53:32Z",
   "summary": {
     "total": 666,
-    "passed": 166,
-    "failed": 402,
+    "passed": 169,
+    "failed": 399,
     "skipped": 98,
     "duration_seconds": 3
   },
@@ -99,8 +99,8 @@
     },
     {
       "name": "arrayind1",
-      "status": "FAIL",
-      "error": "Output differs from arrayind1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "arrayind2",
@@ -2079,8 +2079,8 @@
     },
     {
       "name": "nsforloop",
-      "status": "FAIL",
-      "error": "Output differs from nsforloop.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nsfuncrecurse",
@@ -2129,8 +2129,8 @@
     },
     {
       "name": "numindex",
-      "status": "FAIL",
-      "error": "Output differs from numindex.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "numrange",
