@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-28T09:00:27Z",
+  "timestamp": "2026-12-28T14:56:14Z",
   "summary": {
     "total": 666,
     "passed": 167,
     "failed": 401,
     "skipped": 98,
-    "duration_seconds": 26
+    "duration_seconds": 30
   },
   "environment": {
     "rust_awk_version": "0.1.0",
@@ -99,8 +99,8 @@
     },
     {
       "name": "arrayind1",
-      "status": "FAIL",
-      "error": "Output differs from arrayind1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "arrayind2",
@@ -844,8 +844,8 @@
     },
     {
       "name": "forref",
-      "status": "PASS",
-      "error": ""
+      "status": "FAIL",
+      "error": "Output differs from forref.ok"
     },
     {
       "name": "forsimp",
