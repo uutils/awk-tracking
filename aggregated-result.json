@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-28T14:56:14Z",
+  "timestamp": "2026-12-30T04:49:10Z",
   "summary": {
     "total": 666,
-    "passed": 167,
-    "failed": 401,
+    "passed": 171,
+    "failed": 397,
     "skipped": 98,
-    "duration_seconds": 30
+    "duration_seconds": 32
   },
   "environment": {
     "rust_awk_version": "0.1.0",
@@ -844,8 +844,8 @@
     },
     {
       "name": "forref",
-      "status": "FAIL",
-      "error": "Output differs from forref.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "forsimp",
@@ -1204,8 +1204,8 @@
     },
     {
       "name": "icasers",
-      "status": "FAIL",
-      "error": "Output differs from icasers.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "id",
@@ -1219,8 +1219,8 @@
     },
     {
       "name": "igncfs",
-      "status": "FAIL",
-      "error": "Output differs from igncfs.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "ignrcas2",
@@ -1234,8 +1234,8 @@
     },
     {
       "name": "ignrcas4",
-      "status": "FAIL",
-      "error": "Output differs from ignrcas4.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "ignrcase",
