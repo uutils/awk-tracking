@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-30T04:49:10Z",
+  "timestamp": "2026-12-30T15:46:38Z",
   "summary": {
     "total": 666,
-    "passed": 171,
-    "failed": 397,
+    "passed": 175,
+    "failed": 393,
     "skipped": 98,
-    "duration_seconds": 32
+    "duration_seconds": 35
   },
   "environment": {
     "rust_awk_version": "0.1.0",
@@ -99,8 +99,8 @@
     },
     {
       "name": "arrayind1",
-      "status": "PASS",
-      "error": ""
+      "status": "FAIL",
+      "error": "Output differs from arrayind1.ok"
     },
     {
       "name": "arrayind2",
@@ -844,8 +844,8 @@
     },
     {
       "name": "forref",
-      "status": "PASS",
-      "error": ""
+      "status": "FAIL",
+      "error": "Output differs from forref.ok"
     },
     {
       "name": "forsimp",
@@ -1214,8 +1214,8 @@
     },
     {
       "name": "igncdym",
-      "status": "FAIL",
-      "error": "Output differs from igncdym.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "igncfs",
@@ -1584,8 +1584,8 @@
     },
     {
       "name": "localenl",
-      "status": "FAIL",
-      "error": "Output differs from localenl.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "longsub",
@@ -1624,13 +1624,13 @@
     },
     {
       "name": "match4",
-      "status": "FAIL",
-      "error": "Output differs from match4.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "matchuninitialized",
-      "status": "FAIL",
-      "error": "Output differs from matchuninitialized.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "math",
@@ -2584,8 +2584,8 @@
     },
     {
       "name": "regeq",
-      "status": "FAIL",
-      "error": "Output differs from regeq.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "regex3minus",
@@ -2649,8 +2649,8 @@
     },
     {
       "name": "reint",
-      "status": "FAIL",
-      "error": "Output differs from reint.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "reint2",
