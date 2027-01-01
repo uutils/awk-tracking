@@ -1,11 +1,11 @@
 {
-  "timestamp": "2027-01-01T06:22:15Z",
+  "timestamp": "2027-01-01T21:06:55Z",
   "summary": {
     "total": 666,
-    "passed": 175,
-    "failed": 393,
+    "passed": 208,
+    "failed": 360,
     "skipped": 98,
-    "duration_seconds": 37
+    "duration_seconds": 30
   },
   "environment": {
     "rust_awk_version": "0.1.0",
@@ -44,8 +44,8 @@
     },
     {
       "name": "anchgsub",
-      "status": "FAIL",
-      "error": "Output differs from anchgsub.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "anchor",
@@ -99,8 +99,8 @@
     },
     {
       "name": "arrayind1",
-      "status": "FAIL",
-      "error": "Output differs from arrayind1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "arrayind2",
@@ -299,8 +299,8 @@
     },
     {
       "name": "backgsub",
-      "status": "FAIL",
-      "error": "Output differs from backgsub.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "backsmalls1",
@@ -689,8 +689,8 @@
     },
     {
       "name": "exit",
-      "status": "FAIL",
-      "error": "Output differs from exit.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "exit2",
@@ -729,8 +729,8 @@
     },
     {
       "name": "fieldassign",
-      "status": "FAIL",
-      "error": "Output differs from fieldassign.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "fieldwdth",
@@ -744,8 +744,8 @@
     },
     {
       "name": "fldchg",
-      "status": "FAIL",
-      "error": "Output differs from fldchg.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "fldchgnf",
@@ -844,8 +844,8 @@
     },
     {
       "name": "forref",
-      "status": "FAIL",
-      "error": "Output differs from forref.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "forsimp",
@@ -1119,8 +1119,8 @@
     },
     {
       "name": "gnuops3",
-      "status": "FAIL",
-      "error": "Output differs from gnuops3.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "gnureops",
@@ -1139,18 +1139,18 @@
     },
     {
       "name": "gsubnulli18n",
-      "status": "FAIL",
-      "error": "Output differs from gsubnulli18n.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "gsubtest",
-      "status": "FAIL",
-      "error": "Output differs from gsubtest.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "gsubtst2",
-      "status": "FAIL",
-      "error": "Output differs from gsubtst2.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "gsubtst3",
@@ -1159,8 +1159,8 @@
     },
     {
       "name": "gsubtst4",
-      "status": "FAIL",
-      "error": "Output differs from gsubtst4.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "gsubtst5",
@@ -1169,18 +1169,18 @@
     },
     {
       "name": "gsubtst6",
-      "status": "FAIL",
-      "error": "Output differs from gsubtst6.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "gsubtst7",
-      "status": "FAIL",
-      "error": "Output differs from gsubtst7.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "gsubtst8",
-      "status": "FAIL",
-      "error": "Output differs from gsubtst8.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "hex",
@@ -1239,8 +1239,8 @@
     },
     {
       "name": "ignrcase",
-      "status": "FAIL",
-      "error": "Output differs from ignrcase.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "incdupe",
@@ -1589,8 +1589,8 @@
     },
     {
       "name": "longsub",
-      "status": "FAIL",
-      "error": "Output differs from longsub.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "longwrds",
@@ -1679,8 +1679,8 @@
     },
     {
       "name": "mdim1",
-      "status": "FAIL",
-      "error": "Output differs from mdim1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "mdim2",
@@ -1729,8 +1729,8 @@
     },
     {
       "name": "memleak2",
-      "status": "FAIL",
-      "error": "Output differs from memleak2.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "memleak3",
@@ -1884,13 +1884,13 @@
     },
     {
       "name": "nasty",
-      "status": "FAIL",
-      "error": "Output differs from nasty.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nasty2",
-      "status": "FAIL",
-      "error": "Output differs from nasty2.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nastyparm",
@@ -1984,13 +1984,13 @@
     },
     {
       "name": "noloop1",
-      "status": "FAIL",
-      "error": "Output differs from noloop1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "noloop2",
-      "status": "FAIL",
-      "error": "Output differs from noloop2.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nondec",
@@ -2079,8 +2079,8 @@
     },
     {
       "name": "nsforloop",
-      "status": "FAIL",
-      "error": "Output differs from nsforloop.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nsfuncrecurse",
@@ -2319,8 +2319,8 @@
     },
     {
       "name": "posix2008sub",
-      "status": "FAIL",
-      "error": "Output differs from posix2008sub.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "posix_compare",
@@ -2559,8 +2559,8 @@
     },
     {
       "name": "rebt8b1",
-      "status": "FAIL",
-      "error": "Output differs from rebt8b1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "rebt8b2",
@@ -2659,8 +2659,8 @@
     },
     {
       "name": "reparse",
-      "status": "FAIL",
-      "error": "Output differs from reparse.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "resplit",
@@ -3014,8 +3014,8 @@
     },
     {
       "name": "subamp",
-      "status": "FAIL",
-      "error": "Output differs from subamp.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "subback",
@@ -3024,8 +3024,8 @@
     },
     {
       "name": "subi18n",
-      "status": "FAIL",
-      "error": "Output differs from subi18n.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "subsepnm",
@@ -3299,23 +3299,23 @@
     },
     {
       "name": "wideidx2",
-      "status": "FAIL",
-      "error": "Output differs from wideidx2.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "widesub",
-      "status": "FAIL",
-      "error": "Output differs from widesub.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "widesub2",
-      "status": "FAIL",
-      "error": "Output differs from widesub2.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "widesub3",
-      "status": "FAIL",
-      "error": "Output differs from widesub3.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "widesub4",
