@@ -18,7 +18,7 @@ Below is the evolution of how many [onetrue-awk](https://github.com/onetrueawk/a
 
 ![onetrue-awk testsuite evolution](onetrue-results.svg)
 
-Changes are documented in the json file ([onetrue-result.json](onetrue-result.json)). The tests where gawk and onetrue-awk differ are skipped.
+Changes are documented in the json file ([onetrue-result.json](onetrue-result.json)). The checks that mawk fails are ignored.
 
 Remaining GNU failures are tracked in https://github.com/uutils/awk/issues/251.
 
