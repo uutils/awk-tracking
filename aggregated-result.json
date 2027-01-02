@@ -1,11 +1,11 @@
 {
-  "timestamp": "2027-01-01T21:06:55Z",
+  "timestamp": "2027-01-02T04:34:41Z",
   "summary": {
     "total": 666,
-    "passed": 208,
-    "failed": 360,
+    "passed": 213,
+    "failed": 355,
     "skipped": 98,
-    "duration_seconds": 30
+    "duration_seconds": 20
   },
   "environment": {
     "rust_awk_version": "0.1.0",
@@ -844,8 +844,8 @@
     },
     {
       "name": "forref",
-      "status": "PASS",
-      "error": ""
+      "status": "FAIL",
+      "error": "Output differs from forref.ok"
     },
     {
       "name": "forsimp",
@@ -1034,8 +1034,8 @@
     },
     {
       "name": "gensub",
-      "status": "FAIL",
-      "error": "Output differs from gensub.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "gensub2",
@@ -1049,8 +1049,8 @@
     },
     {
       "name": "gensub4",
-      "status": "FAIL",
-      "error": "Output differs from gensub4.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "getfile",
@@ -2079,8 +2079,8 @@
     },
     {
       "name": "nsforloop",
-      "status": "PASS",
-      "error": ""
+      "status": "FAIL",
+      "error": "Output differs from nsforloop.ok"
     },
     {
       "name": "nsfuncrecurse",
@@ -2269,8 +2269,8 @@
     },
     {
       "name": "parse1",
-      "status": "FAIL",
-      "error": "Output differs from parse1.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "parsefld",
@@ -2614,8 +2614,8 @@
     },
     {
       "name": "regexsub",
-      "status": "FAIL",
-      "error": "Output differs from regexsub.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "reginttrad",
@@ -3019,8 +3019,8 @@
     },
     {
       "name": "subback",
-      "status": "FAIL",
-      "error": "Output differs from subback.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "subi18n",
@@ -3224,8 +3224,8 @@
     },
     {
       "name": "typeof6",
-      "status": "FAIL",
-      "error": "Output differs from typeof6.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "typeof7",
@@ -3319,8 +3319,8 @@
     },
     {
       "name": "widesub4",
-      "status": "FAIL",
-      "error": "Output differs from widesub4.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "wjposer1",
