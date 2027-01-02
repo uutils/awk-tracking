@@ -1,11 +1,11 @@
 {
-  "timestamp": "2027-01-02T04:34:41Z",
+  "timestamp": "2027-01-02T19:07:32Z",
   "summary": {
-    "total": 666,
-    "passed": 213,
-    "failed": 355,
-    "skipped": 98,
-    "duration_seconds": 20
+    "total": 692,
+    "passed": 227,
+    "failed": 373,
+    "skipped": 92,
+    "duration_seconds": 24
   },
   "environment": {
     "rust_awk_version": "0.1.0",
@@ -148,7 +148,7 @@
       "error": "Output differs from arraytype.ok"
     },
     {
-      "name": "arraytype-mpfr",
+      "name": "arrdbg",
       "status": "SKIP",
       "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
     },
@@ -268,11 +268,6 @@
       "error": "Output differs from asortsymtab.ok"
     },
     {
-      "name": "asortsymtab-mpfr",
-      "status": "SKIP",
-      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
-    },
-    {
       "name": "assignnumfield",
       "status": "PASS",
       "error": ""
@@ -281,6 +276,11 @@
       "name": "assignnumfield2",
       "status": "PASS",
       "error": ""
+    },
+    {
+      "name": "assignnumfield3",
+      "status": "FAIL",
+      "error": "Output differs from assignnumfield3.ok"
     },
     {
       "name": "awkpath",
@@ -351,6 +351,11 @@
       "name": "callparam",
       "status": "FAIL",
       "error": "Output differs from callparam.ok"
+    },
+    {
+      "name": "case-check",
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "charasbytes",
@@ -429,8 +434,8 @@
     },
     {
       "name": "commas",
-      "status": "FAIL",
-      "error": "Output differs from commas.ok"
+      "status": "SKIP",
+      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
     },
     {
       "name": "compare",
@@ -521,6 +526,16 @@
       "name": "dbugarray4",
       "status": "FAIL",
       "error": "Output differs from dbugarray4.ok"
+    },
+    {
+      "name": "dbugbadcmd",
+      "status": "FAIL",
+      "error": "Output differs from dbugbadcmd.ok"
+    },
+    {
+      "name": "dbugbreak",
+      "status": "FAIL",
+      "error": "Output differs from dbugbreak.ok"
     },
     {
       "name": "dbugeval",
@@ -668,6 +683,26 @@
       "error": "Output differs from elemnew3.ok"
     },
     {
+      "name": "elemnew4",
+      "status": "FAIL",
+      "error": "Output differs from elemnew4.ok"
+    },
+    {
+      "name": "elemnew5",
+      "status": "FAIL",
+      "error": "Output differs from elemnew5.ok"
+    },
+    {
+      "name": "elemnew6",
+      "status": "FAIL",
+      "error": "Output differs from elemnew6.ok"
+    },
+    {
+      "name": "elemnew7",
+      "status": "FAIL",
+      "error": "Output differs from elemnew7.ok"
+    },
+    {
       "name": "eofsplit",
       "status": "FAIL",
       "error": "Output differs from eofsplit.ok"
@@ -676,6 +711,11 @@
       "name": "eofsrc1",
       "status": "FAIL",
       "error": "Output differs from eofsrc1.ok"
+    },
+    {
+      "name": "equiv",
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "errno",
@@ -733,6 +773,11 @@
       "error": ""
     },
     {
+      "name": "fieldindex",
+      "status": "FAIL",
+      "error": "Output differs from fieldindex.ok"
+    },
+    {
       "name": "fieldwdth",
       "status": "PASS",
       "error": ""
@@ -758,9 +803,9 @@
       "error": ""
     },
     {
-      "name": "fmtspcl-mpfr",
-      "status": "SKIP",
-      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
+      "name": "fmtmix",
+      "status": "FAIL",
+      "error": "Output differs from fmtmix.ok"
     },
     {
       "name": "fmttest",
@@ -788,11 +833,6 @@
       "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
     },
     {
-      "name": "fnarydel-mpfr",
-      "status": "SKIP",
-      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
-    },
-    {
       "name": "fnaryscl",
       "status": "FAIL",
       "error": "Output differs from fnaryscl.ok"
@@ -814,11 +854,6 @@
     },
     {
       "name": "fnparydl",
-      "status": "SKIP",
-      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
-    },
-    {
-      "name": "fnparydl-mpfr",
       "status": "SKIP",
       "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
     },
@@ -1053,6 +1088,11 @@
       "error": ""
     },
     {
+      "name": "gensub5",
+      "status": "PASS",
+      "error": ""
+    },
+    {
       "name": "getfile",
       "status": "SKIP",
       "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
@@ -1128,6 +1168,21 @@
       "error": "Output differs from gnureops.ok"
     },
     {
+      "name": "greek-8bit",
+      "status": "SKIP",
+      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
+    },
+    {
+      "name": "greek-equiv",
+      "status": "FAIL",
+      "error": "Output differs from greek-equiv.ok"
+    },
+    {
+      "name": "greek-utf",
+      "status": "PASS",
+      "error": ""
+    },
+    {
       "name": "gsubasgn",
       "status": "FAIL",
       "error": "Output differs from gsubasgn.ok"
@@ -1193,6 +1248,16 @@
       "error": ""
     },
     {
+      "name": "hex3",
+      "status": "FAIL",
+      "error": "Output differs from hex3.ok"
+    },
+    {
+      "name": "hexfloat",
+      "status": "FAIL",
+      "error": "Output differs from hexfloat.ok"
+    },
+    {
       "name": "hsprint",
       "status": "FAIL",
       "error": "Output differs from hsprint.ok"
@@ -1226,11 +1291,6 @@
       "name": "ignrcas2",
       "status": "PASS",
       "error": ""
-    },
-    {
-      "name": "ignrcas3",
-      "status": "SKIP",
-      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
     },
     {
       "name": "ignrcas4",
@@ -1293,6 +1353,11 @@
       "error": "Output differs from indirectbuiltin.ok"
     },
     {
+      "name": "indirectbuiltin10",
+      "status": "FAIL",
+      "error": "Output differs from indirectbuiltin10.ok"
+    },
+    {
       "name": "indirectbuiltin2",
       "status": "SKIP",
       "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
@@ -1316,6 +1381,21 @@
       "name": "indirectbuiltin6",
       "status": "FAIL",
       "error": "Output differs from indirectbuiltin6.ok"
+    },
+    {
+      "name": "indirectbuiltin7",
+      "status": "FAIL",
+      "error": "Output differs from indirectbuiltin7.ok"
+    },
+    {
+      "name": "indirectbuiltin8",
+      "status": "FAIL",
+      "error": "Output differs from indirectbuiltin8.ok"
+    },
+    {
+      "name": "indirectbuiltin9",
+      "status": "FAIL",
+      "error": "Output differs from indirectbuiltin9.ok"
     },
     {
       "name": "indirectcall",
@@ -1573,6 +1653,16 @@
       "error": "Output differs from lintset.ok"
     },
     {
+      "name": "lintsubarray",
+      "status": "FAIL",
+      "error": "Output differs from lintsubarray.ok"
+    },
+    {
+      "name": "linttypeof",
+      "status": "FAIL",
+      "error": "Output differs from linttypeof.ok"
+    },
+    {
       "name": "lintwarn",
       "status": "FAIL",
       "error": "Output differs from lintwarn.ok"
@@ -1628,6 +1718,21 @@
       "error": ""
     },
     {
+      "name": "match5",
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "name": "matchbadarg1",
+      "status": "FAIL",
+      "error": "Output differs from matchbadarg1.ok"
+    },
+    {
+      "name": "matchbadarg2",
+      "status": "FAIL",
+      "error": "Output differs from matchbadarg2.ok"
+    },
+    {
       "name": "matchuninitialized",
       "status": "PASS",
       "error": ""
@@ -1669,13 +1774,13 @@
     },
     {
       "name": "mbstr1",
-      "status": "FAIL",
-      "error": "Output differs from mbstr1.ok"
+      "status": "SKIP",
+      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
     },
     {
       "name": "mbstr2",
-      "status": "FAIL",
-      "error": "Output differs from mbstr2.ok"
+      "status": "SKIP",
+      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
     },
     {
       "name": "mdim1",
@@ -1718,6 +1823,11 @@
       "error": "Output differs from mdim8.ok"
     },
     {
+      "name": "mdim9",
+      "status": "FAIL",
+      "error": "Output differs from mdim9.ok"
+    },
+    {
       "name": "membug1",
       "status": "PASS",
       "error": ""
@@ -1736,6 +1846,11 @@
       "name": "memleak3",
       "status": "FAIL",
       "error": "Output differs from memleak3.ok"
+    },
+    {
+      "name": "memleak4",
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "minusstr",
@@ -1903,6 +2018,11 @@
       "error": ""
     },
     {
+      "name": "negexp2",
+      "status": "PASS",
+      "error": ""
+    },
+    {
       "name": "negrange",
       "status": "FAIL",
       "error": "Output differs from negrange.ok"
@@ -1959,11 +2079,6 @@
     },
     {
       "name": "nlstringtest",
-      "status": "SKIP",
-      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
-    },
-    {
-      "name": "nlstringtest-nogettext",
       "status": "SKIP",
       "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
     },
@@ -2079,8 +2194,8 @@
     },
     {
       "name": "nsforloop",
-      "status": "FAIL",
-      "error": "Output differs from nsforloop.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "nsfuncrecurse",
@@ -2136,11 +2251,6 @@
       "name": "numrange",
       "status": "FAIL",
       "error": "Output differs from numrange.ok"
-    },
-    {
-      "name": "numrange-mpfr",
-      "status": "SKIP",
-      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
     },
     {
       "name": "numstr1",
@@ -2318,6 +2428,11 @@
       "error": "Output differs from posix.ok"
     },
     {
+      "name": "posix-inf",
+      "status": "PASS",
+      "error": ""
+    },
+    {
       "name": "posix2008sub",
       "status": "PASS",
       "error": ""
@@ -2341,11 +2456,6 @@
       "name": "printf-corners",
       "status": "PASS",
       "error": ""
-    },
-    {
-      "name": "printf-corners-mpfr",
-      "status": "SKIP",
-      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
     },
     {
       "name": "printf0",
@@ -2513,11 +2623,6 @@
       "error": "Output differs from rand.ok"
     },
     {
-      "name": "rand-mpfr",
-      "status": "SKIP",
-      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
-    },
-    {
       "name": "randtest",
       "status": "FAIL",
       "error": "Output differs from randtest.ok"
@@ -2608,9 +2713,19 @@
       "error": "Output differs from regexpbrack2.ok"
     },
     {
+      "name": "regexpbrack3",
+      "status": "PASS",
+      "error": ""
+    },
+    {
       "name": "regexprange",
       "status": "FAIL",
       "error": "Output differs from regexprange.ok"
+    },
+    {
+      "name": "regexpuparrow",
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "regexsub",
@@ -2644,8 +2759,8 @@
     },
     {
       "name": "reindops",
-      "status": "FAIL",
-      "error": "Output differs from reindops.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "reint",
@@ -2838,6 +2953,11 @@
       "error": "Output differs from shadowbuiltin.ok"
     },
     {
+      "name": "shortest-match",
+      "status": "FAIL",
+      "error": "Output differs from shortest-match.ok"
+    },
+    {
       "name": "sigpipe1",
       "status": "FAIL",
       "error": "Output differs from sigpipe1.ok"
@@ -2891,6 +3011,11 @@
       "name": "split_after_fpat",
       "status": "FAIL",
       "error": "Output differs from split_after_fpat.ok"
+    },
+    {
+      "name": "splitany",
+      "status": "FAIL",
+      "error": "Output differs from splitany.ok"
     },
     {
       "name": "splitarg4",
@@ -3073,6 +3198,11 @@
       "error": "Output differs from symtab12.ok"
     },
     {
+      "name": "symtab13",
+      "status": "FAIL",
+      "error": "Output differs from symtab13.ok"
+    },
+    {
       "name": "symtab2",
       "status": "FAIL",
       "error": "Output differs from symtab2.ok"
@@ -3134,11 +3264,6 @@
     },
     {
       "name": "testext",
-      "status": "SKIP",
-      "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
-    },
-    {
-      "name": "testext-mpfr",
       "status": "SKIP",
       "error": "Not run (group-skipped: locale/MPFR/shared-lib)"
     },
@@ -3229,8 +3354,8 @@
     },
     {
       "name": "typeof7",
-      "status": "FAIL",
-      "error": "Output differs from typeof7.ok"
+      "status": "PASS",
+      "error": ""
     },
     {
       "name": "typeof8",
@@ -3284,6 +3409,11 @@
     },
     {
       "name": "uplus",
+      "status": "PASS",
+      "error": ""
+    },
+    {
+      "name": "uplus2",
       "status": "PASS",
       "error": ""
     },
