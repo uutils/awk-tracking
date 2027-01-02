@@ -19,3 +19,59 @@ jobs:
       summary-file: awk-gnu-result.json
       full-result-artifact: awk-gnu-full-result
       full-result-file: awk-gnu-full-result.json
+
+  onetrue:
+    name: Process the onetrue-awk test results
+    ## Both jobs push to this repo.
+    needs: gnu
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+    - name: Checkout repo
+      uses: actions/checkout@v7
+      with:
+        ref: ${{ github.ref_name }}
+
+    - name: Download the onetrue-awk result
+      uses: dawidd6/action-download-artifact@v28
+      with:
+        workflow: GnuTests.yml
+        name: onetrue-test-summary
+        repo: uutils/awk
+        branch: main
+        workflow_conclusion: completed
+        path: dl
+        if_no_artifact_found: warn
+
+    - name: Merge the json files
+      id: merge
+      shell: bash
+      run: |
+        if test -f dl/awk-onetrue-result.json; then
+          jq -s '.[0] * .[1]' onetrue-result.json dl/awk-onetrue-result.json > merged.json
+          mv merged.json onetrue-result.json
+          echo "found=true" >> "$GITHUB_OUTPUT"
+        fi
+        rm -rf dl
+
+    - name: Generate the graph
+      if: steps.merge.outputs.found
+      uses: uutils/uutils-tracking/render-graph@main
+      with:
+        json: onetrue-result.json
+        title: onetrue-awk
+        project: awk
+        output: onetrue-results.svg
+
+    - name: Add & Commit
+      if: steps.merge.outputs.found
+      uses: EndBug/add-and-commit@v11.1.1
+      with:
+        default_author: github_actions
+        message: "Update of the onetrue-awk data and graph"
+        add: |
+          onetrue-result.json
+          onetrue-results.svg
+        pull: '--rebase --autostash'
